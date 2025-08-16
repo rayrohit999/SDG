@@ -1,0 +1,78 @@
+    <!-- Left Sidebar -->
+    <aside class="sidebar" style="width: 280px; background: linear-gradient(135deg, #0d3d91 0%, #26bde2 100%); border-right: 1px solid #e9ecef; padding: 0; box-shadow: 2px 0 10px rgba(0,0,0,0.1);">
+      <div style="padding: 2rem 0;">
+        <div style="padding: 0 1.5rem 1rem 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1);">
+          <h3 style="color: white; font-size: 1.1rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.5px; text-shadow: 0 1px 2px rgba(0,0,0,0.1); font-weight: 600;">SDG Campus</h3>
+        </div>
+        
+        <nav class="sidebar-nav">
+          <ul style="list-style: none; margin: 0; padding: 0;">
+            <!-- Goals Section -->
+            <li style="margin-bottom: 0.25rem;">
+              <div class="menu-section" style="background: rgba(255,255,255,0.1); margin: 0 1rem; border-radius: 8px; overflow: hidden;">
+                <button onclick="toggleSubmenu('goals-menu')" style="width: 100%; background: none; border: none; color: white; padding: 1rem; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; font-weight: 500;">
+                  <span>SDG Goals</span>
+                  <span id="goals-icon" style="transition: transform 0.3s;">▼</span>
+                </button>
+                <div id="goals-menu" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease; background: rgba(255,255,255,0.05);">
+                  <a href="goals.html" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">All 17 Goals</a>
+                  <a href="goals.html#goal13" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Climate Action</a>
+                  <a href="goals.html#goal7" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Clean Energy</a>
+                  <a href="goals.html#goal6" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Clean Water</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Organization Section -->
+            <li style="margin-bottom: 0.25rem;">
+              <div class="menu-section" style="background: rgba(255,255,255,0.1); margin: 0 1rem; border-radius: 8px; overflow: hidden;">
+                <button onclick="toggleSubmenu('org-menu')" style="width: 100%; background: none; border: none; color: white; padding: 1rem; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; font-weight: 500;">
+                  <span>Organization</span>
+                  <span id="org-icon" style="transition: transform 0.3s;">▼</span>
+                </button>
+                <div id="org-menu" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease; background: rgba(255,255,255,0.05);">
+                  <a href="about.html" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">About Initiative</a>
+                  <a href="team.html" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Board Members</a>
+                  <a href="initiatives.html" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Innovation Council</a>
+                  <a href="#policy" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">SDG Policy</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Resources Section -->
+            <li style="margin-bottom: 0.25rem;">
+              <div class="menu-section" style="background: rgba(255,255,255,0.1); margin: 0 1rem; border-radius: 8px; overflow: hidden;">
+                <button onclick="toggleSubmenu('resources-menu')" style="width: 100%; background: none; border: none; color: white; padding: 1rem; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; font-weight: 500;">
+                  <span>Resources</span>
+                  <span id="resources-icon" style="transition: transform 0.3s;">▼</span>
+                </button>
+                <div id="resources-menu" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease; background: rgba(255,255,255,0.05);">
+                  <a href="#dashboard" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Project Dashboard</a>
+                  <a href="#faq" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">FAQ</a>
+                  <a href="#copyrights" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Copyrights</a>
+                  <a href="#policy-ipr" style="display: block; padding: 0.75rem 1.5rem; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-left: 3px solid transparent;">Policy IPR</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Quick Actions -->
+        <div style="margin-top: 2rem; padding: 0 1.5rem;">
+          <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem;">
+            <h4 style="color: white; font-size: 0.9rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 500;">Quick Actions</h4>
+            <div>
+              <a href="initiatives.html" style="display: block; padding: 0.75rem 0; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 0.25rem;">
+                <span>Join Initiative</span>
+              </a>
+              <a href="contact.html" style="display: block; padding: 0.75rem 0; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s; border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 0.25rem;">
+                <span>Contact Us</span>
+              </a>
+              <a href="goals.html" style="display: block; padding: 0.75rem 0; color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.85rem; transition: all 0.3s;">
+                <span>Explore Goals</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
